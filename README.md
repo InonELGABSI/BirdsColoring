@@ -117,7 +117,21 @@ If running locally, ensure you have:
 - **Transfer Learning:** MobileNetV2 encoder significantly improved feature extraction
 - **Training Balance:** Careful discriminator-generator balance crucial for stability
 
+## Interface Preview
 
+![Colorization Interface Demo](interface_test.png)
+
+## Files Structure
+```
+BirdsColoring/
+├── Arch-1-ATDL-FinalProject.ipynb    # Naive CNN models (Google Colab)
+├── Arc-2-ATDL-FinalProject.ipynb     # GAN-based models (Google Colab)  
+├── Test-ATDL-FinalProject.ipynb      # Model comparison (Google Colab)
+├── README.md                          # This file
+├── LICENSE                            # MIT License
+├── THIRD_PARTY_LICENSES.md            # Third-party library licenses
+└── .gitignore                         # Git ignore rules
+```
 
 ## Important Notes
 
